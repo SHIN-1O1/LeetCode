@@ -8,10 +8,7 @@ class Solution:
                 d += 1
         if(nums[0] < nums[n-1]):
             d += 1
-        if(d == 0 or d == 1):
-            return True
-        else:
-            return False
+        return d <= 1
 
 # Synced seamlessly with LeetHub Pro
 # Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
